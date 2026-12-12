@@ -36,3 +36,7 @@ Thumbs.db
 
 # Google Cloud service account
 pubsub-key.json
+
+# Postman local configuration
+.postman/
+postman/
