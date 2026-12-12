@@ -1,0 +1,38 @@
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Build output
+target/
+build/
+out/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local application configurations
+application-local.properties
+application-local.yml
+application-secrets.properties
+
+# GCP credentials and private keys
+credentials.json
+*credentials*.json
+*service-account*.json
+*.pem
+*.key
+*.p12
+*.jks
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Google Cloud service account
+pubsub-key.json
